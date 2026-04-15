@@ -1,0 +1,21 @@
+{
+  "name": "TeleCloud Storage",
+  "short_name": "TeleCloud",
+  "description": "Free unlimited cloud storage powered by Telegram",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0088cc",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
